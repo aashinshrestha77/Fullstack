@@ -19,7 +19,8 @@ function getCoursesByLevel($courses, $level) {
 // Create course summaries
 function getCourseSummaries($courses) {
     return array_map(
-        fn($course) => $course["title"] . " (" . formatDuration((int) $course["category"]["Length"]) . ")",
+        fn($course) => $course["title"] . " (" .
+            formatDuration((int) $course["category"]["Length"]) . ")",
         $courses
     );
 }
